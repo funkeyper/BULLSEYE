@@ -1,0 +1,8 @@
+{
+  "similarity_threshold": 0.65,
+  "request_delay_seconds": 3,
+  "watchlist": [
+    "https://example.gov.ng",
+    "https://example.com.ng"
+  ]
+}
